@@ -1,4 +1,4 @@
-package Basics;
+package Basics.ArrowKeys;
 
 import java.awt.event.KeyEvent;
 import java.awt.event.KeyListener;

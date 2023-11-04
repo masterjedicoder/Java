@@ -1,4 +1,4 @@
-package Basics;
+package Basics.Float;
 import java.util.Scanner;
 
 public class Float {

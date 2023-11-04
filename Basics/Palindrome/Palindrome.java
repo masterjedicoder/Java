@@ -1,4 +1,4 @@
-package Basics;
+package Basics.Palindrome;
 
 public class Palindrome {
     public static void main(String[] args) {

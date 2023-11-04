@@ -1,4 +1,4 @@
-package Basics;
+package Basics.Polymorphism;
 
 class Bird {
     public void sing() {

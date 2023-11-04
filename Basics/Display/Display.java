@@ -1,4 +1,4 @@
-package Basics;
+package Basics.Display;
 
 public class Display {
     

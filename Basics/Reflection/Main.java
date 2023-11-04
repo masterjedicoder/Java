@@ -10,7 +10,7 @@ public class Main {
         for(Field field : catFields) {
                 if(field.getName().equals("name")) {
                 field.setAccessible(true);
-                field.set(myCat, "Archedemmenilalias");
+                //field.set(myCat, "Archedemmenilalias");
             }
         }
         ;

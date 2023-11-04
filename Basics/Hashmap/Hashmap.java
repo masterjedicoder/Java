@@ -1,4 +1,4 @@
-package Basics;
+package Basics.Hashmap;
 
 import java.util.HashMap;
 

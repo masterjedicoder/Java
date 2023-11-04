@@ -1,4 +1,4 @@
-package Basics;
+package Basics.Integer;
 import java.util.Scanner;
 
 public class Int {
