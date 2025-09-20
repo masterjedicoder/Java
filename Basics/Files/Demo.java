@@ -1,24 +1,19 @@
 class Demo {
     public static void main(String args[]) {
 
-        // Primitive Data Type
-        int num = 5;
-        double d = 9.5;
-        float f = 8.5f;
-        long l = 5347335;
-        char c = 'B';
-        int num2 = 9;
+        int num1 = 1;
+        int num2 = 5;
+        int result = 0;
 
+        switch(num1) {
+            case 1:
+                System.out.println("onw");
+                System.out.println("3r");
 
-        System.out.println(num + " + " + d);
-        System.out.println("Halloo" + ": " + f + ": " + l + ": " + c + ": " + num2);
+            default:
+                System.out.println("Default");
+        }
 
-        show();
-
-    }
-
-    public static void show() {
-        System.out.println("in show");
     }
 
 }
