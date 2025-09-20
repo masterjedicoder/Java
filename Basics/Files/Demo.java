@@ -7,7 +7,7 @@ class Demo {
         float f = 8.5f;
         long l = 534335;
         char c = 'B';
-        int num2 = 7;
+        int num2 = 6;
 
 
         System.out.println(num + " + " + d);
