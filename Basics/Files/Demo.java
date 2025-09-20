@@ -11,7 +11,7 @@ class Demo {
                 System.out.println("3r");
 
             default:
-                System.out.println("Default");
+                System.out.println("Defaults");
         }
 
     }
