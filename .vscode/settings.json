@@ -1,3 +1,44 @@
 {
-    "java.debug.settings.onBuildFailureProceed": true
+    "java.debug.settings.onBuildFailureProceed": true,
+    // Doki ----------------------------------------------------------------
+    "doki.statusbar.name": "The Disastrous Life of Saiki K. + God of HighSchool",
+    // End Doki ------------------------------------------------------------
+    "cSpell.words": [
+    "arange",
+    "axhline",
+    "boxlayout",
+    "cmap",
+    "horizontalalignment",
+    "iscontinue",
+    "kivy",
+    "linestyle",
+    "mpatches",
+    "mplcursors",
+    "numoftimes",
+    "polyfit",
+    "printl",
+    "Tableux",
+    "Vigenere",
+    "Vigenère",
+    "xlabel",
+    "ylabel"
+],
+"MicroPython.executeButton": [
+    {
+        "text": "▶",
+        "tooltip": "Run",
+        "alignment": "left",
+        "command": "extension.executeFile",
+        "priority": 3.5
+    }
+],
+"MicroPython.syncButton": [
+    {
+        "text": "$(sync)",
+        "tooltip": "sync",
+        "alignment": "left",
+        "command": "extension.execute",
+        "priority": 4
+    }
+]
 }

@@ -1,4 +1,4 @@
-package Basics.Abstact;
+package Basics.Abstract;
 
 abstract class Dog {
     public void bark() {
