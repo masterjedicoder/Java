@@ -11,5 +11,13 @@ class Demo {
 
 
         System.out.println(num + " + " + d);
+
+        show();
+
     }
+
+    public static void show() {
+        System.out.println("in show");
+    }
+
 }
