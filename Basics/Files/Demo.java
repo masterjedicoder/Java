@@ -11,6 +11,7 @@ class Demo {
 
 
         System.out.println(num + " + " + d);
+        System.out.println("Halloo" + ": " + f + ": " + l + ": " + c + ": " + num2);
 
         show();
 
