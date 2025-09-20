@@ -5,7 +5,7 @@ class Demo {
         int num = 5;
         double d = 9.5;
         float f = 8.5f;
-        long l = 534335;
+        long l = 5347335;
         char c = 'B';
         int num2 = 6;
 
